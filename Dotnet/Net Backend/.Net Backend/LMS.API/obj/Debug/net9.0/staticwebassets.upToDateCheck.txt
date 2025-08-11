@@ -1,0 +1,4 @@
+wwwroot\uploads\courses\3\ebf8fd31-d4cc-44af-8f31-0dc00fa48a36.pdf
+wwwroot\uploads\courses\4\7e98d1b3-fedb-4d1e-b194-d5cc5de5f9f5.png
+wwwroot\uploads\courses\4\c413f688-463c-4eee-85bd-248c3345b5c5.pdf
+wwwroot\uploads\courses\3\ec479962-bad9-4273-92bb-714084387a68.pdf

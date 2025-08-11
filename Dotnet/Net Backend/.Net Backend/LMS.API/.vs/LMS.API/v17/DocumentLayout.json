@@ -1,0 +1,244 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|c:\\cdac final project\\final project cdac\\dotnet\\net backend\\.net backend\\lms.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|c:\\cdac final project\\final project cdac\\dotnet\\net backend\\.net backend\\lms.api\\data\\lmsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|solutionrelative:data\\lmsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|c:\\cdac final project\\final project cdac\\dotnet\\net backend\\.net backend\\lms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|c:\\cdac final project\\final project cdac\\dotnet\\net backend\\.net backend\\lms.api\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|solutionrelative:dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|c:\\cdac final project\\final project cdac\\dotnet\\net backend\\.net backend\\lms.api\\dtos\\coursedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|solutionrelative:dtos\\coursedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|c:\\cdac final project\\final project cdac\\dotnet\\net backend\\.net backend\\lms.api\\controllers\\contentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|solutionrelative:controllers\\contentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|c:\\cdac final project\\final project cdac\\dotnet\\net backend\\.net backend\\lms.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|solutionrelative:services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|c:\\cdac final project\\final project cdac\\dotnet\\net backend\\.net backend\\lms.api\\services\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|solutionrelative:services\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|c:\\cdac final project\\final project cdac\\dotnet\\net backend\\.net backend\\lms.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|c:\\cdac final project\\final project cdac\\dotnet\\net backend\\.net backend\\lms.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|c:\\cdac final project\\final project cdac\\dotnet\\net backend\\.net backend\\lms.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|c:\\cdac final project\\final project cdac\\dotnet\\net backend\\.net backend\\lms.api\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C5205ED-EBBF-C4B9-09D6-D6A1392E79CB}|LMS.API.csproj|solutionrelative:models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAgwBIBAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T09:56:24.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T09:56:15.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T09:56:02.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LMSDbContext.cs",
+              "DocumentMoniker": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Data\\LMSDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\LMSDbContext.cs",
+              "ToolTip": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Data\\LMSDbContext.cs",
+              "RelativeToolTip": "Data\\LMSDbContext.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAgwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T09:55:40.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "Services\\JwtService.cs",
+              "ToolTip": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Services\\JwtService.cs",
+              "RelativeToolTip": "Services\\JwtService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAADEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T09:39:36.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Services\\FileService.cs",
+              "RelativeDocumentMoniker": "Services\\FileService.cs",
+              "ToolTip": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Services\\FileService.cs",
+              "RelativeToolTip": "Services\\FileService.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAYwIQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T19:45:55.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ContentController.cs",
+              "DocumentMoniker": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Controllers\\ContentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ContentController.cs",
+              "ToolTip": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Controllers\\ContentController.cs",
+              "RelativeToolTip": "Controllers\\ContentController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T19:45:33.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CourseDTOs.cs",
+              "DocumentMoniker": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\DTOs\\CourseDTOs.cs",
+              "RelativeDocumentMoniker": "DTOs\\CourseDTOs.cs",
+              "ToolTip": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\DTOs\\CourseDTOs.cs",
+              "RelativeToolTip": "DTOs\\CourseDTOs.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T18:43:49.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthDTOs.cs",
+              "DocumentMoniker": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\DTOs\\AuthDTOs.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthDTOs.cs",
+              "ToolTip": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\DTOs\\AuthDTOs.cs",
+              "RelativeToolTip": "DTOs\\AuthDTOs.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwCgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T18:32:15.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwFkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T18:29:56.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T18:21:20.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "Models\\Course.cs",
+              "ToolTip": "C:\\CDAC FINAL PROJECT\\final project cdac\\Dotnet\\Net Backend\\.Net Backend\\LMS.API\\Models\\Course.cs",
+              "RelativeToolTip": "Models\\Course.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T18:21:16.981Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

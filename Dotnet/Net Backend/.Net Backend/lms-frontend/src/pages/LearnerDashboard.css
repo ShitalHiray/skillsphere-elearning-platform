@@ -1,0 +1,498 @@
+/* Student Dashboard Styles */
+.student-dashboard {
+  background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+  min-height: 100vh;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.student-header {
+  background: linear-gradient(135deg, #7b1fa2 0%, #6a1b9a 100%);
+  color: white;
+  padding: 2rem 0;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.student-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.student-subtitle {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Stats Cards */
+.student-stats-card {
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: none;
+  height: 100%;
+}
+
+.student-stats-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.student-stats-card.primary {
+  background: linear-gradient(135deg, #7b1fa2 0%, #6a1b9a 100%);
+  color: white;
+}
+
+.student-stats-card.success {
+  background: linear-gradient(135deg, #388e3c 0%, #2e7d32 100%);
+  color: white;
+}
+
+.student-stats-card.warning {
+  background: linear-gradient(135deg, #f57c00 0%, #ef6c00 100%);
+  color: white;
+}
+
+.student-stats-card.info {
+  background: linear-gradient(135deg, #0288d1 0%, #0277bd 100%);
+  color: white;
+}
+
+.student-stats-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  opacity: 0.8;
+}
+
+.student-stats-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.student-stats-label {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  font-weight: 500;
+}
+
+/* Course Cards */
+.enrolled-course-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: none;
+  overflow: hidden;
+  height: 100%;
+}
+
+.enrolled-course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.enrolled-course-image {
+  height: 200px;
+  background: linear-gradient(135deg, #7b1fa2 0%, #6a1b9a 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 3rem;
+  position: relative;
+}
+
+.enrolled-course-progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.enrolled-course-progress-bar {
+  height: 100%;
+  background: #4caf50;
+  transition: width 0.6s ease;
+}
+
+.enrolled-course-content {
+  padding: 1.5rem;
+}
+
+.enrolled-course-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.enrolled-course-instructor {
+  color: #7b1fa2;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.enrolled-course-description {
+  color: #6c757d;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.enrolled-course-progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.enrolled-course-progress-text {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.enrolled-course-progress-percentage {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #7b1fa2;
+}
+
+.enrolled-course-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Buttons */
+.btn-student {
+  border-radius: 25px;
+  font-weight: 600;
+  padding: 0.5rem 1.5rem;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-student-primary {
+  background: linear-gradient(135deg, #7b1fa2 0%, #6a1b9a 100%);
+  color: white;
+}
+
+.btn-student-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(123, 31, 162, 0.3);
+}
+
+.btn-student-success {
+  background: linear-gradient(135deg, #388e3c 0%, #2e7d32 100%);
+  color: white;
+}
+
+.btn-student-success:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(56, 142, 60, 0.3);
+}
+
+.btn-student-warning {
+  background: linear-gradient(135deg, #f57c00 0%, #ef6c00 100%);
+  color: white;
+}
+
+.btn-student-warning:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(245, 124, 0, 0.3);
+}
+
+.btn-student-outline {
+  border: 2px solid #7b1fa2;
+  color: #7b1fa2;
+  background: transparent;
+}
+
+.btn-student-outline:hover {
+  background: #7b1fa2;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Quick Actions */
+.student-quick-actions {
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  margin-bottom: 2rem;
+}
+
+.student-quick-action-btn {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border: none;
+  border-radius: 15px;
+  padding: 1rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  color: #2c3e50;
+  text-decoration: none;
+  display: block;
+  height: 100%;
+}
+
+.student-quick-action-btn:hover {
+  background: linear-gradient(135deg, #7b1fa2 0%, #6a1b9a 100%);
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(123, 31, 162, 0.3);
+  text-decoration: none;
+}
+
+.student-quick-action-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.student-quick-action-title {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.student-quick-action-desc {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Recent Activity */
+.student-activity-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.student-activity-header {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 1.5rem;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.student-activity-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.student-activity-item {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #f8f9fa;
+  transition: all 0.3s ease;
+}
+
+.student-activity-item:hover {
+  background: rgba(123, 31, 162, 0.05);
+}
+
+.student-activity-item:last-child {
+  border-bottom: none;
+}
+
+.student-activity-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1rem;
+  margin-right: 1rem;
+}
+
+.student-activity-icon.course {
+  background: linear-gradient(135deg, #7b1fa2 0%, #6a1b9a 100%);
+}
+
+.student-activity-icon.quiz {
+  background: linear-gradient(135deg, #f57c00 0%, #ef6c00 100%);
+}
+
+.student-activity-icon.achievement {
+  background: linear-gradient(135deg, #388e3c 0%, #2e7d32 100%);
+}
+
+.student-activity-content {
+  flex: 1;
+}
+
+.student-activity-message {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 0.25rem;
+}
+
+.student-activity-time {
+  font-size: 0.8rem;
+  color: #6c757d;
+}
+
+/* Progress Bars */
+.progress-student {
+  height: 8px;
+  border-radius: 4px;
+  background: #e9ecef;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-bar-student {
+  border-radius: 4px;
+  transition: width 0.6s ease;
+}
+
+.progress-bar-primary {
+  background: linear-gradient(135deg, #7b1fa2 0%, #6a1b9a 100%);
+}
+
+.progress-bar-success {
+  background: linear-gradient(135deg, #388e3c 0%, #2e7d32 100%);
+}
+
+.progress-bar-warning {
+  background: linear-gradient(135deg, #f57c00 0%, #ef6c00 100%);
+}
+
+/* Achievement Badges */
+.achievement-badge {
+  display: inline-flex;
+  align-items: center;
+  background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+  color: #333;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin: 0.25rem;
+  box-shadow: 0 2px 10px rgba(255, 215, 0, 0.3);
+}
+
+.achievement-icon {
+  margin-right: 0.5rem;
+  font-size: 1.1rem;
+}
+
+/* Learning Path */
+.learning-path-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.learning-path-header {
+  background: linear-gradient(135deg, #7b1fa2 0%, #6a1b9a 100%);
+  color: white;
+  padding: 1.5rem;
+}
+
+.learning-path-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.learning-path-step {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #f8f9fa;
+  transition: all 0.3s ease;
+}
+
+.learning-path-step:hover {
+  background: rgba(123, 31, 162, 0.05);
+}
+
+.learning-path-step:last-child {
+  border-bottom: none;
+}
+
+.learning-path-step.completed {
+  background: rgba(56, 142, 60, 0.1);
+}
+
+.learning-path-step.current {
+  background: rgba(123, 31, 162, 0.1);
+  border-left: 4px solid #7b1fa2;
+}
+
+.step-number {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #7b1fa2;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  margin-right: 1rem;
+}
+
+.step-number.completed {
+  background: #388e3c;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-title {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 0.25rem;
+}
+
+.step-description {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .student-title {
+    font-size: 2rem;
+  }
+  
+  .student-stats-number {
+    font-size: 2rem;
+  }
+  
+  .enrolled-course-progress-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .enrolled-course-actions {
+    flex-direction: column;
+  }
+  
+  .student-quick-action-btn {
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .student-header {
+    padding: 1.5rem 0;
+  }
+  
+  .student-title {
+    font-size: 1.75rem;
+  }
+  
+  .student-stats-card {
+    margin-bottom: 1rem;
+  }
+} 

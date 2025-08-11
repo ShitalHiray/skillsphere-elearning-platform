@@ -1,0 +1,52 @@
+# Server
+server.port=8080
+
+# PostgreSQL DB Config 
+spring.datasource.url=jdbc:postgresql://localhost:5432/skill_sphere?ApplicationName=SkillSphere&reWriteBatchedInserts=true
+spring.datasource.username=postgres
+spring.datasource.password=cdac
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# Database connection properties for timezone handling
+spring.datasource.hikari.connection-init-sql=SET timezone = 'UTC'; SET datestyle = 'ISO, DMY'; SET session_replication_role = replica; SET lock_timeout = '5s'; SET statement_timeout = '30s'
+spring.datasource.hikari.connection-test-query=SELECT 1
+spring.datasource.hikari.maximum-pool-size=10
+spring.datasource.hikari.minimum-idle=5
+
+# JPA + Hibernate
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+
+# Timezone Configuration - Store times as-is without conversion
+spring.jpa.properties.hibernate.jdbc.time_zone=UTC
+spring.jpa.properties.hibernate.connection.timezone=UTC
+spring.jpa.properties.hibernate.jdbc.time_zone_default=UTC
+spring.jpa.properties.hibernate.jdbc.lob.non_contextual_creation=true
+spring.jpa.properties.hibernate.jdbc.batch_size=20
+spring.jpa.properties.hibernate.order_inserts=true
+spring.jpa.properties.hibernate.order_updates=true
+spring.jpa.properties.hibernate.jdbc.batch_versioned_data=true
+spring.jackson.time-zone=UTC
+spring.jackson.date-format=yyyy-MM-dd HH:mm:ss
+
+
+# JWT Config
+jwt.secret=b234167ca14aad194a0eb40bafefdc972e0546509542f5ee1d325dd25b3ebc96Th1s1sASuperLongSecretKeyWithAtLeast64Characters1234567890ABCDEF
+jwt.expirationMs=3600000
+
+# Spring Security
+spring.security.user.name=admin
+spring.security.user.password=admin# 
+spring.devtools.restart.enabled=true
+
+# Allow circular references as last resort for security filter
+spring.main.allow-circular-references=true
+
+# Max file size for upload (200MB)
+spring.servlet.multipart.max-file-size=200MB
+spring.servlet.multipart.max-request-size=200MB
+
+# Local upload path (you can customize)
+media.upload.dir=C:/CDAC FINAL PROJECT/final project cdac/backend (2)/backend/uploads
+media.base.url=/media/download/
